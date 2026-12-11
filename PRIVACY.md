@@ -16,7 +16,16 @@ frameworks and are never uploaded to a server.
 ## Data collected by PurePixel
 PurePixel itself has no account system, no analytics and does not upload photos, metadata, contacts
 or location. Settings, credit balance and locally stored history thumbnails stay in the app's
-sandbox on your device.
+sandbox on your device. The optional rewarded ads use Google AdMob, described below.
+
+## Purchases
+Subscriptions and the lifetime purchase are processed by Apple. The app receives only entitlement
+status. Manage or cancel in **Settings → Apple ID → Subscriptions**.
+
+## Usage statistics
+Pro users can see lifetime counters (photos processed, data saved, operations) on the Pro tab.
+These counters are stored only in the app's sandbox on your device and can be reset at any time from
+that screen. They are never uploaded.
 
 ## Advertising credits (Google AdMob)
 The free plan offers optional rewarded ads served by **Google AdMob**. When you tap "Watch ad", the
@@ -33,16 +42,9 @@ decline tracking and still use the app and the rest of the free tier. Google's p
 <https://policies.google.com/privacy>. A reward credit is granted only after AdMob reports that the
 ad was completed.
 
-## Purchases
-Subscriptions and the lifetime purchase are processed by Apple. The app receives only entitlement
-status. Manage or cancel in **Settings → Apple ID → Subscriptions**.
-
 ## Your choices
-- **Photos:** iOS Settings → PurePixel → Photos; choose “None” to revoke access.
-- **Tracking:** iOS Settings → Privacy & Security → Tracking → PurePixel.
-- **Ads/personalisation:** AdMob consent form (where required) or the app's ad settings.
-- **Data deletion:** delete the app from iPhone Storage, or use Clear History inside the app.
+Remove photos in the app, clear history in Settings, and revoke photo access anytime in
+**iOS Settings → Privacy & Security → Photos**.
 
 ## Contact
-Open an issue at https://github.com/akagunduzu/purepixel-public/issues or email
-**umutakagunduz5@gmail.com**.
+Open an issue at https://github.com/akagunduzu/purepixel-public/issues or email **umutakagunduz5@gmail.com**.
