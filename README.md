@@ -4,7 +4,7 @@ A privacy-first photo utility for iPhone. Remove metadata, upscale with on-devic
 photos — **your images never leave the iPhone**.
 
 - No account, no upload, no analytics.
-- On-device Core ML upscaling with seven models.
+- On-device Core ML upscaling with four models (Pure, Balanced, Restore, Art).
 - Batch processing, history and a free daily credit allowance.
 - Optional rewarded ads only when you ask for extra credits.
 
