@@ -26,3 +26,7 @@ Read [SUPPORT.md](SUPPORT.md) or email **umutakagunduz5@gmail.com**.
 
 Read the [Privacy Policy](PRIVACY.md). PurePixel processes photos on-device; the optional rewarded
 ads are served by Google AdMob under Google's privacy policy.
+
+## Terms
+
+Read the [Terms & Conditions](TERMS.md). By installing or using PurePixel you agree to them.
