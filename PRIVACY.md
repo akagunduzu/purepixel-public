@@ -2,8 +2,8 @@
 
 **Last updated: December 2026**
 
-PurePixel is an on-device photo utility for iPhone. Photos are processed locally with Apple's
-frameworks and are never uploaded to a server.
+PurePixel is an on-device photo utility for iPhone. Photos and any files you import (videos,
+audio, documents, archives, SVG/text) are processed locally and are never uploaded to a server.
 
 ## What the app processes
 - **Photo library:** access is requested only when you add photos. Selected photos are read to
@@ -12,6 +12,9 @@ frameworks and are never uploaded to a server.
 - **AI upscaling:** model inference runs on device with Core ML. Photos and prompts never leave
   the device.
 - **Metadata:** EXIF/GPS/camera data is read so you can review it and is removed when you ask.
+- **Imported files:** when you use “Import files”, the selected files are cleaned on-device and
+  exported to the Files app. The originals are left untouched unless you delete them yourself, and
+  no file content is uploaded or stored by PurePixel.
 
 ## Data collected by PurePixel
 PurePixel itself has no account system, no analytics and does not upload photos, metadata, contacts
