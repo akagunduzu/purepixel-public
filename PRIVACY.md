@@ -12,8 +12,8 @@ audio, documents, archives, SVG/text) are processed locally and are never upload
 - **AI upscaling:** model inference runs on device with Core ML. Photos and prompts never leave
   the device.
 - **Metadata:** EXIF/GPS/camera data is read so you can review it and is removed when you ask.
-- **Imported files:** when you use “Import files”, the selected files are cleaned on-device and
-  exported to the Files app. The originals are left untouched unless you delete them yourself, and
+- **Imported files:** when you use “Import files” or pick videos from the photo-library picker, the
+  selected files are cleaned on-device and exported to the Files app. The originals are left untouched unless you delete them yourself, and
   no file content is uploaded or stored by PurePixel.
 
 ## Data collected by PurePixel
