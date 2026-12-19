@@ -2,26 +2,32 @@
 
 **Last updated: December 2026**
 
-PurePixel is an on-device photo utility for iPhone. Photos and any files you import (videos,
-audio, documents, archives, SVG/text) are processed locally and are never uploaded to a server.
+PurePixel is an on-device photo and video utility for iPhone. Photos, videos and any files you
+import (audio, documents, archives, SVG/text) are processed locally and are never uploaded to a
+server.
 
 ## What the app processes
-- **Photo library:** access is requested only when you add photos. Selected photos are read to
-  clean metadata, upscale or compress them. Results are written back only when you tap
-  “Save to Gallery”.
-- **AI upscaling:** model inference runs on device with Core ML. Photos and prompts never leave
-  the device.
+- **Photo library:** access is requested when you add photos or videos. Selected photos are read to
+  clean metadata, upscale or compress them; selected videos are read by the Video Upscaler. Results
+  are written back only when you tap “Save to Gallery”. The Video Upscaler removes an original gallery
+  video only when you explicitly choose “Remove Original” and confirm in the system Photos prompt.
+- **AI upscaling:** photo and video inference runs on device with Core ML. Photos, videos and
+  prompts never leave the device.
 - **Metadata:** EXIF/GPS/camera data is read so you can review it and is removed when you ask.
+- **Video Upscaler:** selected videos are decoded, upscaled and re-encoded entirely on-device with
+  Core Image and/or Core ML; the original audio is copied into the output. Nothing is uploaded.
+  Original files are deleted only after a successful export or save and only when you choose
+  “Remove Original”.
 - **Imported files:** when you use “Import files” or pick photos/videos from the photo-library
-  picker, the selected files are cleaned on-device and exported to Files or saved to Photos. The
+  picker, the selected files are processed on-device and exported to Files or saved to Photos. The
   originals are left untouched unless you explicitly choose “Remove Originals”, which deletes the
   whole selection in one batch (Photos asks once for the batch; imported files are deleted only
   after the export or save succeeds). No file content is uploaded or stored by PurePixel.
 
 ## Data collected by PurePixel
-PurePixel itself has no account system, no analytics and does not upload photos, metadata, contacts
-or location. Settings, credit balance and locally stored history thumbnails stay in the app's
-sandbox on your device. The optional rewarded ads use Google AdMob, described below.
+PurePixel itself has no account system, no analytics and does not upload photos, videos, metadata,
+contacts or location. Settings, credit balance and locally stored history thumbnails stay in the
+app's sandbox on your device. The optional rewarded ads use Google AdMob, described below.
 
 ## Purchases
 Subscriptions and the lifetime purchase are processed by Apple. The app receives only entitlement
@@ -48,7 +54,7 @@ decline tracking and still use the app and the rest of the free tier. Google's p
 ad was completed.
 
 ## Your choices
-Remove photos in the app, clear history in Settings, and revoke photo access anytime in
+Remove photos or videos in the app, clear history in Settings, and revoke photo access anytime in
 **iOS Settings → Privacy & Security → Photos**.
 
 ## Contact
